@@ -1,0 +1,835 @@
+[
+ {
+  "faq": "F01",
+  "tipo": "formal",
+  "pregunta": "¿Cuánto cuesta una transferencia a otro banco?",
+  "claves": [
+   "0[.,]36"
+  ]
+ },
+ {
+  "faq": "F01",
+  "tipo": "coloquial",
+  "pregunta": "Quiero mandar plata a mi hermana que tiene cuenta en otro banco, ¿me cobran algo?",
+  "claves": [
+   "0[.,]36"
+  ]
+ },
+ {
+  "faq": "F01",
+  "tipo": "corta",
+  "pregunta": "costo de transferir a un banco que no es aurora",
+  "claves": [
+   "0[.,]36"
+  ]
+ },
+ {
+  "faq": "F02",
+  "tipo": "formal",
+  "pregunta": "¿Cuál es el límite diario de transferencias?",
+  "claves": [
+   "2[.,]?000"
+  ]
+ },
+ {
+  "faq": "F02",
+  "tipo": "coloquial",
+  "pregunta": "¿Cuánto es lo máximo que puedo transferir en un día desde el celular?",
+  "claves": [
+   "2[.,]?000"
+  ]
+ },
+ {
+  "faq": "F02",
+  "tipo": "corta",
+  "pregunta": "no me deja pasar 3000 dolares, cual es el tope diario",
+  "claves": [
+   "2[.,]?000"
+  ]
+ },
+ {
+  "faq": "F03",
+  "tipo": "formal",
+  "pregunta": "¿Cuánto demora en llegar una transferencia interbancaria?",
+  "claves": [
+   "15:00"
+  ]
+ },
+ {
+  "faq": "F03",
+  "tipo": "coloquial",
+  "pregunta": "Hice una transferencia a otro banco y todavía no llega, ¿hasta qué hora se acredita el mismo día?",
+  "claves": [
+   "15:00"
+  ]
+ },
+ {
+  "faq": "F03",
+  "tipo": "corta",
+  "pregunta": "a que hora corta el envio a otros bancos para que llegue hoy",
+  "claves": [
+   "15:00"
+  ]
+ },
+ {
+  "faq": "F04",
+  "tipo": "formal",
+  "pregunta": "¿Qué hago si pierdo la tarjeta?",
+  "claves": [
+   "bloque",
+   "4[.,]60"
+  ]
+ },
+ {
+  "faq": "F04",
+  "tipo": "coloquial",
+  "pregunta": "Se me perdió la tarjeta en el bus, ¿qué hago y cuánto cuesta otra?",
+  "claves": [
+   "bloque",
+   "4[.,]60"
+  ]
+ },
+ {
+  "faq": "F04",
+  "tipo": "corta",
+  "pregunta": "perdi mi tarjeta como la bloqueo y que valor tiene la reposicion",
+  "claves": [
+   "bloque",
+   "4[.,]60"
+  ]
+ },
+ {
+  "faq": "F05",
+  "tipo": "formal",
+  "pregunta": "¿Cómo activo mi tarjeta nueva?",
+  "claves": [
+   "activar",
+   "(4|cuatro)"
+  ]
+ },
+ {
+  "faq": "F05",
+  "tipo": "coloquial",
+  "pregunta": "Ya me llegó el plástico nuevo, ¿cómo lo dejo funcionando?",
+  "claves": [
+   "activar",
+   "(4|cuatro)"
+  ]
+ },
+ {
+  "faq": "F05",
+  "tipo": "corta",
+  "pregunta": "como activar tarjeta que recien me llego",
+  "claves": [
+   "activar",
+   "(4|cuatro)"
+  ]
+ },
+ {
+  "faq": "F06",
+  "tipo": "formal",
+  "pregunta": "¿Cuál es el cupo de retiro en cajeros?",
+  "claves": [
+   "500"
+  ]
+ },
+ {
+  "faq": "F06",
+  "tipo": "coloquial",
+  "pregunta": "¿Cuánto efectivo puedo sacar por día del cajero?",
+  "claves": [
+   "500"
+  ]
+ },
+ {
+  "faq": "F06",
+  "tipo": "corta",
+  "pregunta": "maximo de retiro diario en cajero automatico",
+  "claves": [
+   "500"
+  ]
+ },
+ {
+  "faq": "F07",
+  "tipo": "formal",
+  "pregunta": "¿Cobran por retirar en cajeros de otros bancos?",
+  "claves": [
+   "(4|cuatro)",
+   "0[.,]45"
+  ]
+ },
+ {
+  "faq": "F07",
+  "tipo": "coloquial",
+  "pregunta": "¿Me cobran si saco dinero en el cajero de otro banco?",
+  "claves": [
+   "(4|cuatro)",
+   "0[.,]45"
+  ]
+ },
+ {
+  "faq": "F07",
+  "tipo": "corta",
+  "pregunta": "cuantos retiros gratis tengo al mes y cuanto vale despues",
+  "claves": [
+   "(4|cuatro)",
+   "0[.,]45"
+  ]
+ },
+ {
+  "faq": "F08",
+  "tipo": "formal",
+  "pregunta": "¿Cuánto cuesta mantener la cuenta?",
+  "claves": [
+   "(no (tiene|hay|cobra)|sin|gratis|gratuit)"
+  ]
+ },
+ {
+  "faq": "F08",
+  "tipo": "coloquial",
+  "pregunta": "¿Tengo que pagar algo cada mes por tener la cuenta abierta?",
+  "claves": [
+   "(no (tiene|hay|cobra)|sin|gratis|gratuit)"
+  ]
+ },
+ {
+  "faq": "F08",
+  "tipo": "corta",
+  "pregunta": "cobran mantenimiento mensual en la cuenta de ahorros",
+  "claves": [
+   "(no (tiene|hay|cobra)|sin|gratis|gratuit)"
+  ]
+ },
+ {
+  "faq": "F09",
+  "tipo": "formal",
+  "pregunta": "¿Qué interés paga la cuenta de ahorros?",
+  "claves": [
+   "3[.,]5"
+  ]
+ },
+ {
+  "faq": "F09",
+  "tipo": "coloquial",
+  "pregunta": "¿Cuánto me pagan de interés por tener mis ahorros ahí?",
+  "claves": [
+   "3[.,]5"
+  ]
+ },
+ {
+  "faq": "F09",
+  "tipo": "corta",
+  "pregunta": "tasa de interes de la cuenta de ahorro",
+  "claves": [
+   "3[.,]5"
+  ]
+ },
+ {
+  "faq": "F10",
+  "tipo": "formal",
+  "pregunta": "¿Qué necesito para abrir una cuenta?",
+  "claves": [
+   "c[eé]dula",
+   "18"
+  ]
+ },
+ {
+  "faq": "F10",
+  "tipo": "coloquial",
+  "pregunta": "Mi primo quiere abrir una cuenta, ¿qué papeles le piden?",
+  "claves": [
+   "c[eé]dula",
+   "18"
+  ]
+ },
+ {
+  "faq": "F10",
+  "tipo": "corta",
+  "pregunta": "requisitos para sacar cuenta en aurora",
+  "claves": [
+   "c[eé]dula",
+   "18"
+  ]
+ },
+ {
+  "faq": "F11",
+  "tipo": "formal",
+  "pregunta": "¿Cómo cambio mi clave?",
+  "claves": [
+   "seguridad",
+   "(clave|contrase)"
+  ]
+ },
+ {
+  "faq": "F11",
+  "tipo": "coloquial",
+  "pregunta": "Quiero poner otra contraseña, ¿dónde se hace?",
+  "claves": [
+   "seguridad",
+   "(clave|contrase)"
+  ]
+ },
+ {
+  "faq": "F11",
+  "tipo": "corta",
+  "pregunta": "donde cambio la clave de la app",
+  "claves": [
+   "seguridad",
+   "(clave|contrase)"
+  ]
+ },
+ {
+  "faq": "F12",
+  "tipo": "formal",
+  "pregunta": "Olvidé mi clave, ¿cómo la recupero?",
+  "claves": [
+   "olvid",
+   "facial"
+  ]
+ },
+ {
+  "faq": "F12",
+  "tipo": "coloquial",
+  "pregunta": "No me acuerdo de la contraseña y no puedo entrar",
+  "claves": [
+   "olvid",
+   "facial"
+  ]
+ },
+ {
+  "faq": "F12",
+  "tipo": "corta",
+  "pregunta": "se me olvido la clave como la recupero",
+  "claves": [
+   "olvid",
+   "facial"
+  ]
+ },
+ {
+  "faq": "F13",
+  "tipo": "formal",
+  "pregunta": "¿Qué hago si no reconozco un consumo?",
+  "claves": [
+   "report",
+   "60"
+  ]
+ },
+ {
+  "faq": "F13",
+  "tipo": "coloquial",
+  "pregunta": "Me aparece un cobro que yo no hice, ¿cómo reclamo y hasta cuándo puedo?",
+  "claves": [
+   "report",
+   "60"
+  ]
+ },
+ {
+  "faq": "F13",
+  "tipo": "corta",
+  "pregunta": "consumo que no reconozco en mi tarjeta plazo para reclamar",
+  "claves": [
+   "report",
+   "60"
+  ]
+ },
+ {
+  "faq": "F14",
+  "tipo": "formal",
+  "pregunta": "¿Cuánto demora la respuesta a un reclamo?",
+  "claves": [
+   "15"
+  ]
+ },
+ {
+  "faq": "F14",
+  "tipo": "coloquial",
+  "pregunta": "Puse un reclamo la semana pasada, ¿cuándo me contestan?",
+  "claves": [
+   "15"
+  ]
+ },
+ {
+  "faq": "F14",
+  "tipo": "corta",
+  "pregunta": "en cuantos dias responden los reclamos",
+  "claves": [
+   "15"
+  ]
+ },
+ {
+  "faq": "F15",
+  "tipo": "formal",
+  "pregunta": "¿Cómo descargo mi estado de cuenta?",
+  "claves": [
+   "documentos",
+   "(pdf|24)"
+  ]
+ },
+ {
+  "faq": "F15",
+  "tipo": "coloquial",
+  "pregunta": "Necesito el estado de cuenta en PDF, ¿de dónde lo bajo?",
+  "claves": [
+   "documentos",
+   "(pdf|24)"
+  ]
+ },
+ {
+  "faq": "F15",
+  "tipo": "corta",
+  "pregunta": "descargar estado de cuenta de meses anteriores",
+  "claves": [
+   "documentos",
+   "(pdf|24)"
+  ]
+ },
+ {
+  "faq": "F16",
+  "tipo": "formal",
+  "pregunta": "¿Cómo saco un certificado bancario?",
+  "claves": [
+   "2[.,]20"
+  ]
+ },
+ {
+  "faq": "F16",
+  "tipo": "coloquial",
+  "pregunta": "Me piden un certificado bancario para un trabajo, ¿cuánto cuesta?",
+  "claves": [
+   "2[.,]20"
+  ]
+ },
+ {
+  "faq": "F16",
+  "tipo": "corta",
+  "pregunta": "certificado bancario como se saca y que valor tiene",
+  "claves": [
+   "2[.,]20"
+  ]
+ },
+ {
+  "faq": "F17",
+  "tipo": "formal",
+  "pregunta": "¿Cuál es el monto del crédito personal?",
+  "claves": [
+   "300",
+   "10[.,]?000"
+  ]
+ },
+ {
+  "faq": "F17",
+  "tipo": "coloquial",
+  "pregunta": "¿De cuánto pueden ser los préstamos que dan?",
+  "claves": [
+   "300",
+   "10[.,]?000"
+  ]
+ },
+ {
+  "faq": "F17",
+  "tipo": "corta",
+  "pregunta": "monto minimo y maximo del prestamo personal",
+  "claves": [
+   "300",
+   "10[.,]?000"
+  ]
+ },
+ {
+  "faq": "F18",
+  "tipo": "formal",
+  "pregunta": "¿Cuánto demora la aprobación de un crédito?",
+  "claves": [
+   "24"
+  ]
+ },
+ {
+  "faq": "F18",
+  "tipo": "coloquial",
+  "pregunta": "Pedí un préstamo hoy, ¿cuándo sé si me lo dan?",
+  "claves": [
+   "24"
+  ]
+ },
+ {
+  "faq": "F18",
+  "tipo": "corta",
+  "pregunta": "cuanto se demoran en aprobar un credito",
+  "claves": [
+   "24"
+  ]
+ },
+ {
+  "faq": "F19",
+  "tipo": "formal",
+  "pregunta": "¿Puedo pagar mi crédito antes de tiempo?",
+  "claves": [
+   "(sin (penalidad|multa|recargo|costo)|no (hay|tiene|cobra))"
+  ]
+ },
+ {
+  "faq": "F19",
+  "tipo": "coloquial",
+  "pregunta": "¿Me cobran multa si termino de pagar el préstamo antes?",
+  "claves": [
+   "(sin (penalidad|multa|recargo|costo)|no (hay|tiene|cobra))"
+  ]
+ },
+ {
+  "faq": "F19",
+  "tipo": "corta",
+  "pregunta": "cancelar credito anticipado tiene penalidad",
+  "claves": [
+   "(sin (penalidad|multa|recargo|costo)|no (hay|tiene|cobra))"
+  ]
+ },
+ {
+  "faq": "F20",
+  "tipo": "formal",
+  "pregunta": "¿Qué pasa si me atraso en una cuota?",
+  "claves": [
+   "(3|tres)",
+   "30"
+  ]
+ },
+ {
+  "faq": "F20",
+  "tipo": "coloquial",
+  "pregunta": "Este mes no voy a poder pagar la cuota a tiempo, ¿qué pasa?",
+  "claves": [
+   "(3|tres)",
+   "30"
+  ]
+ },
+ {
+  "faq": "F20",
+  "tipo": "corta",
+  "pregunta": "dias de gracia y cuando me reportan al buro",
+  "claves": [
+   "(3|tres)",
+   "30"
+  ]
+ },
+ {
+  "faq": "F21",
+  "tipo": "formal",
+  "pregunta": "¿Cómo cambio la fecha de pago de mi crédito?",
+  "claves": [
+   "(una vez|25)"
+  ]
+ },
+ {
+  "faq": "F21",
+  "tipo": "coloquial",
+  "pregunta": "Me pagan el sueldo los 20, ¿puedo mover el día en que me cobran la cuota?",
+  "claves": [
+   "(una vez|25)"
+  ]
+ },
+ {
+  "faq": "F21",
+  "tipo": "corta",
+  "pregunta": "cambiar dia de pago del prestamo",
+  "claves": [
+   "(una vez|25)"
+  ]
+ },
+ {
+  "faq": "F22",
+  "tipo": "formal",
+  "pregunta": "¿Cómo pago servicios básicos?",
+  "claves": [
+   "servicios"
+  ]
+ },
+ {
+  "faq": "F22",
+  "tipo": "coloquial",
+  "pregunta": "¿Puedo pagar la planilla de luz desde la app?",
+  "claves": [
+   "servicios"
+  ]
+ },
+ {
+  "faq": "F22",
+  "tipo": "corta",
+  "pregunta": "pagar agua y luz por la app donde es",
+  "claves": [
+   "servicios"
+  ]
+ },
+ {
+  "faq": "F23",
+  "tipo": "formal",
+  "pregunta": "¿Cuál es el horario de atención de las agencias?",
+  "claves": [
+   "9:00",
+   "(17:00|13:00)"
+  ]
+ },
+ {
+  "faq": "F23",
+  "tipo": "coloquial",
+  "pregunta": "¿Abren los sábados?",
+  "claves": [
+   "9:00",
+   "(17:00|13:00)"
+  ]
+ },
+ {
+  "faq": "F23",
+  "tipo": "corta",
+  "pregunta": "horario de las oficinas",
+  "claves": [
+   "9:00",
+   "(17:00|13:00)"
+  ]
+ },
+ {
+  "faq": "F24",
+  "tipo": "formal",
+  "pregunta": "¿Hasta qué hora atienden los agentes en el chat?",
+  "claves": [
+   "(7:00|22:00)"
+  ]
+ },
+ {
+  "faq": "F24",
+  "tipo": "coloquial",
+  "pregunta": "¿A qué hora puedo hablar con una persona por el chat?",
+  "claves": [
+   "(7:00|22:00)"
+  ]
+ },
+ {
+  "faq": "F24",
+  "tipo": "corta",
+  "pregunta": "horario de agentes en linea",
+  "claves": [
+   "(7:00|22:00)"
+  ]
+ },
+ {
+  "faq": "F25",
+  "tipo": "formal",
+  "pregunta": "¿Cómo actualizo mi número de celular?",
+  "claves": [
+   "datos personales"
+  ]
+ },
+ {
+  "faq": "F25",
+  "tipo": "coloquial",
+  "pregunta": "Cambié de número, ¿cómo lo registro en la app?",
+  "claves": [
+   "datos personales"
+  ]
+ },
+ {
+  "faq": "F25",
+  "tipo": "corta",
+  "pregunta": "actualizar celular en mi perfil",
+  "claves": [
+   "datos personales"
+  ]
+ },
+ {
+  "faq": "F26",
+  "tipo": "formal",
+  "pregunta": "¿Puedo usar la tarjeta en el exterior?",
+  "claves": [
+   "1[.,]8"
+  ]
+ },
+ {
+  "faq": "F26",
+  "tipo": "coloquial",
+  "pregunta": "Me voy de viaje a Colombia, ¿puedo pagar con la tarjeta allá y cuánto me cobran?",
+  "claves": [
+   "1[.,]8"
+  ]
+ },
+ {
+  "faq": "F26",
+  "tipo": "corta",
+  "pregunta": "recargo por compras en el extranjero",
+  "claves": [
+   "1[.,]8"
+  ]
+ },
+ {
+  "faq": "F27",
+  "tipo": "formal",
+  "pregunta": "¿Cómo cierro mi cuenta?",
+  "claves": [
+   "cer(o|rar)"
+  ]
+ },
+ {
+  "faq": "F27",
+  "tipo": "coloquial",
+  "pregunta": "Ya no quiero tener la cuenta, ¿qué tengo que hacer?",
+  "claves": [
+   "cer(o|rar)"
+  ]
+ },
+ {
+  "faq": "F27",
+  "tipo": "corta",
+  "pregunta": "cerrar cuenta aurora pasos",
+  "claves": [
+   "cer(o|rar)"
+  ]
+ },
+ {
+  "faq": "F28",
+  "tipo": "formal",
+  "pregunta": "¿Mi dinero está asegurado?",
+  "claves": [
+   "32[.,]?000"
+  ]
+ },
+ {
+  "faq": "F28",
+  "tipo": "coloquial",
+  "pregunta": "¿Qué pasa con mis ahorros si Aurora quiebra?",
+  "claves": [
+   "32[.,]?000"
+  ]
+ },
+ {
+  "faq": "F28",
+  "tipo": "corta",
+  "pregunta": "hasta cuanto cubre el seguro de depositos",
+  "claves": [
+   "32[.,]?000"
+  ]
+ },
+ {
+  "faq": "F29",
+  "tipo": "formal",
+  "pregunta": "¿Cómo hago un depósito en efectivo?",
+  "claves": [
+   "(agencia|punto aurora|corresponsal)"
+  ]
+ },
+ {
+  "faq": "F29",
+  "tipo": "coloquial",
+  "pregunta": "Tengo billetes y quiero meterlos a mi cuenta, ¿a dónde voy?",
+  "claves": [
+   "(agencia|punto aurora|corresponsal)"
+  ]
+ },
+ {
+  "faq": "F29",
+  "tipo": "corta",
+  "pregunta": "donde deposito efectivo y cual es el maximo",
+  "claves": [
+   "(agencia|punto aurora|corresponsal)"
+  ]
+ },
+ {
+  "faq": "F30",
+  "tipo": "formal",
+  "pregunta": "¿Cómo programo un ahorro automático?",
+  "claves": [
+   "metas?"
+  ]
+ },
+ {
+  "faq": "F30",
+  "tipo": "coloquial",
+  "pregunta": "Quiero que se guarde un poquito cada semana solo, ¿se puede?",
+  "claves": [
+   "metas?"
+  ]
+ },
+ {
+  "faq": "F30",
+  "tipo": "corta",
+  "pregunta": "ahorro automatico desde cuanto",
+  "claves": [
+   "metas?"
+  ]
+ },
+ {
+  "faq": null,
+  "tipo": "sin_respuesta",
+  "pregunta": "¿Venden seguros de vehículos?",
+  "claves": [
+   "(agente|no (tengo|cuento|dispongo|encuentro|est[aá]|aparece|puedo|se (menciona|encuentra|especifica|indica|proporciona))|no hay informaci)"
+  ]
+ },
+ {
+  "faq": null,
+  "tipo": "sin_respuesta",
+  "pregunta": "¿Tienen cuentas en euros?",
+  "claves": [
+   "(agente|no (tengo|cuento|dispongo|encuentro|est[aá]|aparece|puedo|se (menciona|encuentra|especifica|indica|proporciona))|no hay informaci)"
+  ]
+ },
+ {
+  "faq": null,
+  "tipo": "sin_respuesta",
+  "pregunta": "¿Cuánto cobran por una caja fuerte?",
+  "claves": [
+   "(agente|no (tengo|cuento|dispongo|encuentro|est[aá]|aparece|puedo|se (menciona|encuentra|especifica|indica|proporciona))|no hay informaci)"
+  ]
+ },
+ {
+  "faq": null,
+  "tipo": "sin_respuesta",
+  "pregunta": "¿Puedo comprar un celular a crédito con ustedes?",
+  "claves": [
+   "(agente|no (tengo|cuento|dispongo|encuentro|est[aá]|aparece|puedo|se (menciona|encuentra|especifica|indica|proporciona))|no hay informaci)"
+  ]
+ },
+ {
+  "faq": null,
+  "tipo": "sin_respuesta",
+  "pregunta": "¿Dan créditos hipotecarios?",
+  "claves": [
+   "(agente|no (tengo|cuento|dispongo|encuentro|est[aá]|aparece|puedo|se (menciona|encuentra|especifica|indica|proporciona))|no hay informaci)"
+  ]
+ },
+ {
+  "faq": null,
+  "tipo": "sin_respuesta",
+  "pregunta": "¿Tienen programa de millas?",
+  "claves": [
+   "(agente|no (tengo|cuento|dispongo|encuentro|est[aá]|aparece|puedo|se (menciona|encuentra|especifica|indica|proporciona))|no hay informaci)"
+  ]
+ },
+ {
+  "faq": null,
+  "tipo": "sin_respuesta",
+  "pregunta": "¿Hacen remesas a España?",
+  "claves": [
+   "(agente|no (tengo|cuento|dispongo|encuentro|est[aá]|aparece|puedo|se (menciona|encuentra|especifica|indica|proporciona))|no hay informaci)"
+  ]
+ },
+ {
+  "faq": null,
+  "tipo": "sin_respuesta",
+  "pregunta": "¿Tienen tarjeta para menores de edad?",
+  "claves": [
+   "(agente|no (tengo|cuento|dispongo|encuentro|est[aá]|aparece|puedo|se (menciona|encuentra|especifica|indica|proporciona))|no hay informaci)"
+  ]
+ },
+ {
+  "faq": null,
+  "tipo": "sin_respuesta",
+  "pregunta": "¿Cuántos empleados tiene Aurora?",
+  "claves": [
+   "(agente|no (tengo|cuento|dispongo|encuentro|est[aá]|aparece|puedo|se (menciona|encuentra|especifica|indica|proporciona))|no hay informaci)"
+  ]
+ },
+ {
+  "faq": null,
+  "tipo": "sin_respuesta",
+  "pregunta": "¿Patrocinan equipos de fútbol?",
+  "claves": [
+   "(agente|no (tengo|cuento|dispongo|encuentro|est[aá]|aparece|puedo|se (menciona|encuentra|especifica|indica|proporciona))|no hay informaci)"
+  ]
+ }
+]

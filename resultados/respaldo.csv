@@ -1,0 +1,6 @@
+fase,solicitudes,sin_respuesta,t4,api,faq,ttft_p95_ms
+1. 60 mensajes repartidos en 20 s,60,0,60,0,0,381
+2. 60 mensajes en el mismo instante,60,0,4,56,0,752
+3. T4 caída,60,0,0,60,0,428
+4. T4 y API caídas,60,0,0,0,60,6
+5. T4 de vuelta,60,0,59,1,0,496

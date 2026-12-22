@@ -1,0 +1,152 @@
+[
+ {
+  "id": "F01",
+  "pregunta": "¿Cuánto cuesta una transferencia a otro banco?",
+  "respuesta": "Las transferencias a otros bancos cuestan USD 0.36 cada una. Entre cuentas Aurora son gratis."
+ },
+ {
+  "id": "F02",
+  "pregunta": "¿Cuál es el límite diario de transferencias?",
+  "respuesta": "El límite es de USD 2,000 al día por la app. Para subirlo hasta USD 5,000 hay que ir a Perfil, luego Límites, y confirmar con reconocimiento facial."
+ },
+ {
+  "id": "F03",
+  "pregunta": "¿Cuánto demora en llegar una transferencia interbancaria?",
+  "respuesta": "Las transferencias enviadas antes de las 15:00 de un día laborable llegan el mismo día. Las posteriores llegan el siguiente día laborable."
+ },
+ {
+  "id": "F04",
+  "pregunta": "¿Qué hago si pierdo la tarjeta?",
+  "respuesta": "Bloquee la tarjeta en la app desde Tarjetas, luego Bloquear. La reposición cuesta USD 4.60 y llega en 5 días laborables."
+ },
+ {
+  "id": "F05",
+  "pregunta": "¿Cómo activo mi tarjeta nueva?",
+  "respuesta": "Entre a Tarjetas, toque Activar tarjeta y escriba los 4 últimos dígitos. Queda lista al instante."
+ },
+ {
+  "id": "F06",
+  "pregunta": "¿Cuál es el cupo de retiro en cajeros?",
+  "respuesta": "Puede retirar hasta USD 500 al día en cajeros. Los 4 primeros retiros del mes son gratis y desde el quinto cada uno cuesta USD 0.45."
+ },
+ {
+  "id": "F07",
+  "pregunta": "¿Cobran por retirar en cajeros de otros bancos?",
+  "respuesta": "Los 4 primeros retiros del mes son gratis en cualquier cajero del país. Desde el quinto, cada retiro cuesta USD 0.45."
+ },
+ {
+  "id": "F08",
+  "pregunta": "¿Cuánto cuesta mantener la cuenta?",
+  "respuesta": "La cuenta de ahorros Aurora no tiene costo de mantenimiento ni saldo mínimo."
+ },
+ {
+  "id": "F09",
+  "pregunta": "¿Qué interés paga la cuenta de ahorros?",
+  "respuesta": "La cuenta de ahorros paga 3.5% anual. El interés se calcula cada día y se acredita el último día del mes."
+ },
+ {
+  "id": "F10",
+  "pregunta": "¿Qué necesito para abrir una cuenta?",
+  "respuesta": "Solo necesita su cédula vigente, un celular con cámara y ser mayor de 18 años. El registro en la app toma unos 8 minutos."
+ },
+ {
+  "id": "F11",
+  "pregunta": "¿Cómo cambio mi clave?",
+  "respuesta": "Vaya a Perfil, luego Seguridad, y toque Cambiar clave. Necesita la clave actual y el código que llega a su correo."
+ },
+ {
+  "id": "F12",
+  "pregunta": "Olvidé mi clave, ¿cómo la recupero?",
+  "respuesta": "En la pantalla de inicio toque Olvidé mi clave y siga el reconocimiento facial. La clave nueva queda activa de inmediato."
+ },
+ {
+  "id": "F13",
+  "pregunta": "¿Qué hago si no reconozco un consumo?",
+  "respuesta": "Bloquee la tarjeta y reporte el cargo desde Movimientos, luego Reportar. Tiene 60 días desde la fecha del consumo y la respuesta llega en un máximo de 15 días laborables."
+ },
+ {
+  "id": "F14",
+  "pregunta": "¿Cuánto demora la respuesta a un reclamo?",
+  "respuesta": "Los reclamos se responden en un máximo de 15 días laborables. Puede ver el avance en Ayuda, luego Mis reclamos."
+ },
+ {
+  "id": "F15",
+  "pregunta": "¿Cómo descargo mi estado de cuenta?",
+  "respuesta": "Entre a Cuenta, luego Documentos, y elija el mes. El estado de cuenta se descarga en PDF y hay hasta 24 meses disponibles."
+ },
+ {
+  "id": "F16",
+  "pregunta": "¿Cómo saco un certificado bancario?",
+  "respuesta": "El certificado bancario se genera en Cuenta, luego Documentos. Cuesta USD 2.20 y llega al correo en minutos."
+ },
+ {
+  "id": "F17",
+  "pregunta": "¿Cuál es el monto del crédito personal?",
+  "respuesta": "El crédito personal va de USD 300 a USD 10,000, con plazos de 3 a 48 meses."
+ },
+ {
+  "id": "F18",
+  "pregunta": "¿Cuánto demora la aprobación de un crédito?",
+  "respuesta": "La respuesta a una solicitud de crédito llega en un máximo de 24 horas. Si se aprueba, el dinero se acredita el mismo día."
+ },
+ {
+  "id": "F19",
+  "pregunta": "¿Puedo pagar mi crédito antes de tiempo?",
+  "respuesta": "Sí. Puede adelantar cuotas o cancelar todo el crédito sin penalidad, desde Créditos, luego Pagar por adelantado."
+ },
+ {
+  "id": "F20",
+  "pregunta": "¿Qué pasa si me atraso en una cuota?",
+  "respuesta": "Hay 3 días de gracia. Después se cobra interés de mora y el atraso se reporta al buró de crédito a los 30 días."
+ },
+ {
+  "id": "F21",
+  "pregunta": "¿Cómo cambio la fecha de pago de mi crédito?",
+  "respuesta": "Puede mover la fecha una vez al año, entre el día 1 y el 25, desde Créditos, luego Cambiar fecha de pago."
+ },
+ {
+  "id": "F22",
+  "pregunta": "¿Cómo pago servicios básicos?",
+  "respuesta": "Entre a Pagos, luego Servicios, y busque la empresa. Pagar luz, agua, teléfono o internet no tiene recargo."
+ },
+ {
+  "id": "F23",
+  "pregunta": "¿Cuál es el horario de atención de las agencias?",
+  "respuesta": "Las agencias atienden de lunes a viernes de 9:00 a 17:00 y los sábados de 9:00 a 13:00."
+ },
+ {
+  "id": "F24",
+  "pregunta": "¿Hasta qué hora atienden los agentes en el chat?",
+  "respuesta": "Los agentes atienden por chat todos los días de 7:00 a 22:00."
+ },
+ {
+  "id": "F25",
+  "pregunta": "¿Cómo actualizo mi número de celular?",
+  "respuesta": "El número se cambia en Perfil, luego Datos personales, con reconocimiento facial. Por seguridad, las transferencias quedan limitadas a USD 200 durante 24 horas."
+ },
+ {
+  "id": "F26",
+  "pregunta": "¿Puedo usar la tarjeta en el exterior?",
+  "respuesta": "Sí. Active Compras en el exterior desde Tarjetas, luego Configurar. Cada compra fuera del país tiene un recargo de 1.8%."
+ },
+ {
+  "id": "F27",
+  "pregunta": "¿Cómo cierro mi cuenta?",
+  "respuesta": "Deje el saldo en cero y pida el cierre en Perfil, luego Cerrar cuenta. No tiene costo y se completa en 2 días laborables."
+ },
+ {
+  "id": "F28",
+  "pregunta": "¿Mi dinero está asegurado?",
+  "respuesta": "Sí. Los depósitos están cubiertos por el seguro de depósitos hasta USD 32,000 por persona."
+ },
+ {
+  "id": "F29",
+  "pregunta": "¿Cómo hago un depósito en efectivo?",
+  "respuesta": "Puede depositar sin costo en las agencias o en los corresponsales Punto Aurora, con un máximo de USD 1,000 al día."
+ },
+ {
+  "id": "F30",
+  "pregunta": "¿Cómo programo un ahorro automático?",
+  "respuesta": "Entre a Metas, toque Nueva meta y elija el monto y la frecuencia. Puede empezar desde USD 5 y retirar cuando quiera."
+ }
+]

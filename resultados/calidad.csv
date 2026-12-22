@@ -1,0 +1,6 @@
+variante,aciertos_%,formal,coloquial,corta,sin_respuesta,tokens_entrada_media,tokens_salida_media
+Base sin caché,72.0,30/30,16/30,25/30,1/10,887,66
+Prefix caching,72.0,30/30,16/30,25/30,1/10,887,67
+AWQ 4 bits,67.0,26/30,16/30,25/30,0/10,887,55
+Caché + AWQ,67.0,26/30,16/30,25/30,0/10,887,53
+Caché + AWQ con 5 fragmentos,67.0,26/30,17/30,24/30,0/10,984,51
